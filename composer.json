@@ -1,0 +1,8 @@
+{
+    "require": {
+        "mpdf/mpdf": "^8.3",
+        "phpmailer/phpmailer": "^7.1",
+        "tecnickcom/tcpdf": "^6.11",
+        "chillerlan/php-qrcode": "^2.0"
+    }
+}
